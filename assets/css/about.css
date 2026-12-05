@@ -40,7 +40,7 @@
 
 /* Company Info Box - 핵심 강조 섹션 */
 .company-info-box {
-    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    background: var(--accent-soft);
     border: 2px solid var(--primary-color);
     border-radius: 12px;
     padding: 40px;
@@ -113,7 +113,7 @@
 
 /* Our Products */
 .our-products {
-    background: white;
+    background: var(--surface);
     border-radius: 12px;
     padding: 40px;
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
@@ -179,7 +179,7 @@
 
 /* Dashboard Mockup (Illustrative) */
 .dashboard-mock {
-    background: white;
+    background: var(--surface);
     border: 1px solid var(--gray-200);
     border-radius: 12px;
     padding: 24px;
@@ -219,7 +219,7 @@
 }
 
 .kpi-card {
-    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+    background: var(--accent-soft);
     border: 1px solid rgba(37, 99, 235, 0.15);
     border-radius: 8px;
     padding: 16px;

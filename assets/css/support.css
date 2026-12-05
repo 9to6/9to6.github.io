@@ -1,7 +1,7 @@
 /* Support Page Styles */
 
 .support-page {
-    background: white;
+    background: var(--surface);
     border-radius: 12px;
     padding: 48px;
     margin: 40px auto;

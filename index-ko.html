@@ -3,6 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0a0a0f" media="(prefers-color-scheme: dark)">
     <meta name="description" content="Teukgeon Kwon (UniqBuild) - 유용한 모바일 앱 개발">
     <meta name="keywords" content="UniqBuild, 앱 개발, WallFit, 배경화면, 모바일 앱">
     <meta name="author" content="Teukgeon Kwon">
@@ -25,60 +28,69 @@
     <link rel="alternate" hreflang="x-default" href="https://app.uniqbuild.co.kr/">
     <link rel="stylesheet" href="assets/css/main.css">
 </head>
+
 <body>
     <header>
-        <div class="container header-content">
-            <h1><a href="index-ko.html" class="logo-link">UniqBuild</a></h1>
-            <nav class="main-nav">
-                <a href="index-ko.html" class="nav-link active">Home</a>
+        <div class="container wide header-content">
+            <a href="index-ko.html" class="logo-link">UniqBuild</a>
+            <nav class="main-nav" aria-label="주 메뉴">
+                <a href="index-ko.html" class="nav-link active" aria-current="page">Home</a>
                 <a href="about.html" class="nav-link">About</a>
             </nav>
-            <nav class="language-switcher">
-                <a href="index-ko.html" class="active">한국어</a>
-                <a href="index.html">English</a>
+            <nav class="language-switcher" aria-label="언어">
+                <a href="index-ko.html" hreflang="ko" lang="ko" aria-label="한국어"><span class="lang-full">한국어</span><span class="lang-short" aria-hidden="true">KO</span></a>
+                <a href="index.html" hreflang="en" lang="en" class="active" aria-current="true"><span class="lang-full">English</span><span class="lang-short" aria-hidden="true">EN</span></a>
             </nav>
         </div>
     </header>
 
-    <section class="hero">
-        <div class="container">
-            <h1>사용자 경험을 생각하는 앱을 만듭니다</h1>
-            <p class="desktop-only">Teukgeon Kwon (UniqBuild)가 개발한 앱들을 만나보세요</p>
-            <p class="mobile-only">UniqBuild의 앱을 만나보세요</p>
+    <section class="hero hero-home">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="container wide">
+            <p class="eyebrow">서울 기반 모바일 앱 개발사</p>
+            <h1><span class="grad">사용자 경험</span>을 생각하는 앱을 만듭니다</h1>
+            <p class="hero-sub desktop-only">Teukgeon Kwon (UniqBuild)가 개발한 앱들을 만나보세요</p>
+            <p class="hero-sub mobile-only">UniqBuild의 앱을 만나보세요</p>
+            <ul class="hero-apps">
+                <li><a href="#wallfit" aria-label="WallFit"><img src="assets/images/wallfit-icon.png" alt="" width="44" height="44"></a></li>
+                <li><a href="#bottlelog" aria-label="BottleLog"><img src="https://play-lh.googleusercontent.com/g8DaMe6QfOkXNryNj7-cZzgYnf7gUf0PxYdJtwsWxGB4ky_MQXrpcSDxb9b8vq8yRIIpiaTHafxjlpOGrJrRxg=w240-h480-rw" alt="" width="44" height="44"></a></li>
+                <li><a href="#find-difference" aria-label="Difference: No Mercy"><img src="assets/images/find-difference-icon.png" alt="" width="44" height="44"></a></li>
+                <li><a href="#loop-lingo" aria-label="Loop Lingo"><img src="https://lh3.googleusercontent.com/eDcfrMARyQb6xCRoT28AGcrssXT47A29X1GSbEBAxJ7YPECyOwal24y0MLCJDMjJRQHugSQg8MTBEc1zT_mFyMsl=s256" alt="" width="44" height="44"></a></li>
+                <li><a href="#keyquest-typing" aria-label="KeyQuest Typing"><img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/98/e3/1098e338-8f7c-6f88-dc50-cbac709f94fe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" alt="" width="44" height="44"></a></li>
+                <li><a href="#meetphrase" aria-label="MeetPhrase"><img src="assets/images/meetphrase-icon.png" alt="" width="44" height="44"></a></li>
+            </ul>
         </div>
     </section>
 
     <section class="home-intro">
-        <div class="container">
-            <div class="intro-card">
-                <h2>UniqBuild 소개</h2>
-                <p>
-                    UniqBuild는 대한민국 서울에 기반을 둔 모바일 앱 개발사입니다.
-                    자체 개발자 계정으로 App Store와 Google Play에 iOS·Android 앱을 직접 출시·운영하며,
-                    사용자 경험을 최우선으로 생각하는 앱을 만듭니다.
-                </p>
-                <p>
-                    자사 앱 홍보를 위해 Google Ads 앱 설치 캠페인을 직접 집행하고,
-                    Google Ads API로 자사 캠페인을 관리(생성·수정·예산/입찰 조정)하며
-                    성과 데이터를 내부 리포팅·분석에 활용합니다.
-                </p>
-                <a href="about.html" class="intro-link">회사 정보 자세히 보기 →</a>
-                <span class="separator" style="color:var(--gray-200);margin:0 8px;">|</span>
-                <a href="google-ads-api-use-case.html" class="intro-link">Google Ads API 사용 목적 →</a>
+        <div class="container wide">
+            <div class="intro-grid">
+                <h2 class="intro-title">UniqBuild 소개</h2>
+                <div class="intro-body">
+                    <p>UniqBuild는 대한민국 서울에 기반을 둔 모바일 앱 개발사입니다. 자체 개발자 계정으로 App Store와 Google Play에 iOS·Android 앱을 직접 출시·운영하며, 사용자 경험을 최우선으로 생각하는 앱을 만듭니다.</p>
+                    <p>자사 앱 홍보를 위해 Google Ads 앱 설치 캠페인을 직접 집행하고, Google Ads API로 자사 캠페인을 관리(생성·수정·예산/입찰 조정)하며 성과 데이터를 내부 리포팅·분석에 활용합니다.</p>
+                </div>
+                <div class="intro-links">
+                    <a href="about.html" class="button">회사 정보 자세히 보기 →</a>
+                    <a href="google-ads-api-use-case.html" class="text-link">Google Ads API 사용 목적 →</a>
+                </div>
             </div>
         </div>
     </section>
 
-    <main class="apps-section">
-        <div class="container">
-            <h2 class="section-title">앱</h2>
+    <main class="apps-section" id="apps">
+        <div class="container wide">
+            <div class="section-head">
+                <h2 class="section-title">앱 <span class="count">6</span></h2>
+                <p class="section-note">iOS · Android · macOS · Windows · Chrome</p>
+            </div>
             <div class="apps-grid">
                 <!-- WallFit App Card -->
-                <article class="app-card">
+                <article class="app-card" id="wallfit">
                     <div class="app-card-header">
                         <img src="assets/images/wallfit-icon.png" alt="WallFit 아이콘" class="app-icon">
                         <div class="app-info">
-                            <h2>WallFit</h2>
+                            <h3>WallFit</h3>
                             <p class="app-category">배경화면 제작</p>
                         </div>
                     </div>
@@ -107,11 +119,11 @@
                 </article>
 
                 <!-- BottleLog App Card -->
-                <article class="app-card">
+                <article class="app-card" id="bottlelog">
                     <div class="app-card-header">
                         <img src="https://play-lh.googleusercontent.com/g8DaMe6QfOkXNryNj7-cZzgYnf7gUf0PxYdJtwsWxGB4ky_MQXrpcSDxb9b8vq8yRIIpiaTHafxjlpOGrJrRxg=w240-h480-rw" alt="BottleLog 아이콘" class="app-icon">
                         <div class="app-info">
-                            <h2>BottleLog</h2>
+                            <h3>BottleLog</h3>
                             <p class="app-category">음료 기록</p>
                         </div>
                     </div>
@@ -140,11 +152,11 @@
                 </article>
 
                 <!-- Difference: No Mercy App Card -->
-                <article class="app-card">
+                <article class="app-card" id="find-difference">
                     <div class="app-card-header">
                         <img src="assets/images/find-difference-icon.png" alt="Difference: No Mercy 아이콘" class="app-icon">
                         <div class="app-info">
-                            <h2>Difference: No Mercy</h2>
+                            <h3>Difference: No Mercy</h3>
                             <p class="app-category">차이점 찾기 게임</p>
                         </div>
                     </div>
@@ -173,11 +185,11 @@
                 </article>
 
                 <!-- Loop Lingo Chrome Extension Card -->
-                <article class="app-card">
+                <article class="app-card" id="loop-lingo">
                     <div class="app-card-header">
                         <img src="https://lh3.googleusercontent.com/eDcfrMARyQb6xCRoT28AGcrssXT47A29X1GSbEBAxJ7YPECyOwal24y0MLCJDMjJRQHugSQg8MTBEc1zT_mFyMsl=s256" alt="Loop Lingo 아이콘" class="app-icon">
                         <div class="app-info">
-                            <h2>Loop Lingo</h2>
+                            <h3>Loop Lingo</h3>
                             <p class="app-category">YouTube 언어 학습 · 크롬 확장 프로그램</p>
                         </div>
                     </div>
@@ -200,11 +212,11 @@
                 </article>
 
                 <!-- KeyQuest Typing App Card -->
-                <article class="app-card">
+                <article class="app-card" id="keyquest-typing">
                     <div class="app-card-header">
                         <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/10/98/e3/1098e338-8f7c-6f88-dc50-cbac709f94fe/AppIcon-0-0-1x_U007emarketing-0-11-0-85-220.png/512x512bb.jpg" alt="KeyQuest Typing 아이콘" class="app-icon">
                         <div class="app-info">
-                            <h2>KeyQuest Typing</h2>
+                            <h3>KeyQuest Typing</h3>
                             <p class="app-category">타자 연습 게임</p>
                         </div>
                     </div>
@@ -245,11 +257,11 @@
                 </article>
 
                 <!-- MeetPhrase App Card -->
-                <article class="app-card">
+                <article class="app-card" id="meetphrase">
                     <div class="app-card-header">
                         <img src="assets/images/meetphrase-icon.png" alt="MeetPhrase 아이콘" class="app-icon">
                         <div class="app-info">
-                            <h2>MeetPhrase</h2>
+                            <h3>MeetPhrase</h3>
                             <p class="app-category">영어 회의 자막 · 번역 · 노트</p>
                         </div>
                     </div>
@@ -257,7 +269,7 @@
                         영어 회의를 실시간 영어 자막과 번역으로 따라가고, 회의 노트와 비즈니스 영어 표현까지 정리해 주는 앱. 녹음과 자막은 기본적으로 iPhone에만 저장됩니다.
                     </p>
                     <div class="store-buttons">
-                        <span class="store-button ios" style="background: var(--gray-200); color: var(--gray-600); pointer-events: none;">
+                        <span class="store-button soon">
                             <svg viewBox="0 0 24 24" fill="currentColor">
                                 <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
                             </svg>
@@ -270,21 +282,28 @@
                         <a href="meetphrase/support.html">Support</a>
                     </div>
                 </article>
+            
             </div>
         </div>
     </main>
 
-    <footer>
-        <div class="container">
-            <nav class="footer-nav">
-                <a href="about.html">회사 소개</a>
-                <span class="separator">|</span>
-                <a href="google-ads-api-use-case.html">Google Ads API 사용 목적</a>
-            </nav>
-            <p>UniqBuild · Seoul, Republic of Korea</p>
-            <p>문의: <a href="mailto:cs@uniqbuild.co.kr">cs@uniqbuild.co.kr</a></p>
-            <p>개발자: Teukgeon Kwon (UniqBuild)</p>
-            <p>&copy; 2026 UniqBuild. All rights reserved.</p>
+    <footer class="site-footer">
+        <div class="container wide">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <a href="index-ko.html" class="logo-link">UniqBuild</a>
+                    <p>UniqBuild · Seoul, Republic of Korea</p>
+                    <p>문의: <a href="mailto:cs@uniqbuild.co.kr">cs@uniqbuild.co.kr</a></p>
+                </div>
+                <nav class="footer-nav" aria-label="푸터">
+                    <a href="about.html">회사 소개</a>
+                    <a href="google-ads-api-use-case.html">Google Ads API 사용 목적</a>
+                </nav>
+            </div>
+            <div class="footer-bottom">
+                <p>개발자: Teukgeon Kwon (UniqBuild)</p>
+                <p>&copy; 2026 UniqBuild. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 </body>
