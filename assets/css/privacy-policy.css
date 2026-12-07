@@ -81,6 +81,31 @@
     margin-bottom: 0;
 }
 
+.privacy-policy table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    font-size: 0.9375rem;
+    display: block;
+    overflow-x: auto;
+}
+
+.privacy-policy th,
+.privacy-policy td {
+    border: 1px solid var(--border);
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+    line-height: 1.6;
+}
+
+.privacy-policy th {
+    background: var(--surface-2);
+    color: var(--text-color);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
 /* Responsive Design */
 @media (max-width: 768px) {
     .privacy-policy {
