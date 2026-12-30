@@ -63,13 +63,18 @@
                 </ul>
 
                 <h3>2.2 User-Provided Information</h3>
-                <p>Currently, BottleLog does not require user accounts, but stores the following information locally:</p>
+                <p>You can use BottleLog without signing in, or sign in with a Google or Apple account (Apple on iOS only). The following information is sent to and stored on our servers to provide the app's features:</p>
                 <ul>
-                    <li><strong>Beverage Records:</strong> Type, amount, time, notes</li>
-                    <li><strong>Custom Beverage Information:</strong> User-entered beverage names and details</li>
-                    <li><strong>App Settings:</strong> User preferences and app configuration</li>
+                    <li><strong>Account Information (if you sign in):</strong> Email address, name, profile picture URL, and the user identifier from the sign-in provider</li>
+                    <li><strong>Anonymous Identifier (if you do not sign in):</strong> A random ID created by the app, IP address, and client environment information</li>
+                    <li><strong>Collection and Purchase Records:</strong> Products, quantity, purchase price, purchase date, notes, and owned or consumed status</li>
+                    <li><strong>Receipt Photos:</strong> Photos you upload for automatic price recognition and the recognized content. Your IP address at upload is also stored to enforce usage limits.</li>
+                    <li><strong>Label Photos:</strong> Photos used for search are only used to find the product and are not stored. Photos you submit through the label photo feature are stored and may be shown to other users after review.</li>
+                    <li><strong>Custom Products and Likes:</strong> Product names and details you add, and your reactions to products</li>
+                    <li><strong>AI Assistant Usage:</strong> Your questions and attached photos are used to generate answers. Answers are stored temporarily for up to 15 minutes, and usage counts and your consent status are stored with your account.</li>
                 </ul>
-                <p><strong>Important:</strong> This beverage tracking data is stored locally on your device only and is not transmitted to our servers.</p>
+                <p>App settings are stored on your device. On iOS, receipt records and photos may also be stored in your private iCloud, which we cannot access.</p>
+                <p>Purchase prices may be aggregated in a form that does not identify you and shown to other users as market price information.</p>
 
                 <h3>2.3 Information Collected by Third-Party Services</h3>
                 <p>The app uses third-party services that may collect information used to identify you:</p>
@@ -78,6 +83,8 @@
                     <li><strong>Unity (LevelPlay, Unity Ads):</strong> Advertising identifiers, device information, approximate location based on IP address, ad views and clicks, diagnostics</li>
                     <li><strong>Meta (Audience Network):</strong> Advertising identifiers, device information, IP address, ad views and clicks, crash and diagnostic data</li>
                     <li><strong>Firebase Analytics:</strong> App usage patterns, event data, crash reports</li>
+                    <li><strong>AI Services (Google Gemini, OpenAI):</strong> Receipt and label photos or the text recognized from them, and questions and photos you send to the AI assistant</li>
+                    <li><strong>Sign-In Services (Google, Apple):</strong> Account information needed to sign in</li>
                 </ul>
                 <p>Privacy policies of third-party services:</p>
                 <ul>
@@ -85,6 +92,8 @@
                     <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity</a></li>
                     <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta</a></li>
                     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase</a></li>
+                    <li><a href="https://openai.com/policies/privacy-policy/" target="_blank" rel="noopener noreferrer">OpenAI</a></li>
+                    <li><a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener noreferrer">Apple</a></li>
                 </ul>
             </section>
 
@@ -93,8 +102,9 @@
                 <p>The collected information is used for the following purposes:</p>
                 <ul>
                     <li><strong>Service Provision and Maintenance:</strong> Providing app functionality, technical support</li>
-                    <li><strong>Beverage Tracking Features:</strong> Storing user-entered beverage/drink data on local device</li>
-                    <li><strong>Statistics and Insights:</strong> Analyzing drinking patterns (processed locally)</li>
+                    <li><strong>Beverage Tracking Features:</strong> Storing the beverage data you enter on our servers and loading it across your devices</li>
+                    <li><strong>Photo Recognition and AI Answers:</strong> Receipt price recognition, label search, and AI assistant recommendations and answers</li>
+                    <li><strong>Market Price Information:</strong> Showing purchase prices aggregated in a non-identifying form</li>
                     <li><strong>App Improvement:</strong> Enhancing user experience, fixing bugs, optimizing performance</li>
                     <li><strong>Advertising:</strong> Displaying ads (see Section 11.1 for when they are personalized), measuring ad performance, preventing ad fraud</li>
                     <li><strong>Analytics and Statistics:</strong> Analyzing usage patterns, understanding feature adoption</li>
@@ -153,9 +163,10 @@
                     <li><strong>Log Data:</strong> Up to 90 days after collection</li>
                     <li><strong>Analytics Data (Firebase):</strong> 14 months (according to Firebase policy)</li>
                     <li><strong>Advertising Data:</strong> Retained according to third-party advertising partners' policies</li>
-                    <li><strong>Beverage Tracking Data:</strong> Stored on local device until deleted by user</li>
+                    <li><strong>Account Information:</strong> Until you delete your account</li>
+                    <li><strong>Collection, Purchase Records, Receipt Photos, and Upload Records:</strong> Stored on our servers until you request deletion</li>
                 </ul>
-                <p><strong>Upon App Deletion:</strong> When you delete the app, all beverage tracking data stored on your device is permanently deleted. However, data already transmitted to third-party services (Google, Unity, Meta) is handled according to their retention policies.</p>
+                <p><strong>Upon App Deletion:</strong> When you delete the app, data stored on your device is deleted, but data on our servers and in your private iCloud is not. You can delete your account in the app under Settings > Delete Account. To also delete your purchase records and receipt photos, email us at <a href="mailto:cs@uniqbuild.co.kr">cs@uniqbuild.co.kr</a>. In addition, data already transmitted to third-party services (Google, Unity, Meta) is handled according to their retention policies.</p>
             </section>
 
             <section id="children-privacy">
@@ -198,6 +209,7 @@
                     <li><strong>Google Servers:</strong> Located in the United States and other regions</li>
                     <li><strong>Firebase:</strong> Uses Google Cloud Platform infrastructure</li>
                     <li><strong>Unity and Meta Servers:</strong> Located in the United States and other regions</li>
+                    <li><strong>OpenAI Servers:</strong> Located in the United States and other regions</li>
                 </ul>
                 <p>We ensure that appropriate safeguards are in place when your information is transferred to other countries. For EU users, we use Standard Contractual Clauses to protect your data.</p>
             </section>
