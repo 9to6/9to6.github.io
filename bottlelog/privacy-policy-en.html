@@ -35,7 +35,7 @@
     <main class="container">
         <article class="privacy-policy">
             <h1>Privacy Policy</h1>
-            <span class="last-updated">Last Updated: February 12, 2026</span>
+            <span class="last-updated">Last Updated: December 30, 2026</span>
 
             <section id="introduction">
                 <h2>1. Introduction</h2>
@@ -58,7 +58,7 @@
                 <ul>
                     <li><strong>Log Data:</strong> IP address, device name, operating system version, app configuration, time and date of app usage, and other statistics</li>
                     <li><strong>Device Information:</strong> Device model, screen resolution, language settings</li>
-                    <li><strong>Advertising Identifiers:</strong> IDFA (iOS) or AAID (Android) for advertising purposes</li>
+                    <li><strong>Advertising Identifiers:</strong> AAID (Android), or IDFA (iOS) only if you allow tracking, for advertising purposes</li>
                     <li><strong>Usage Data:</strong> In-app activity, session duration, screen views</li>
                 </ul>
 
@@ -75,13 +75,15 @@
                 <p>The app uses third-party services that may collect information used to identify you:</p>
                 <ul>
                     <li><strong>Google Play Services:</strong> Device information, usage statistics</li>
-                    <li><strong>AdMob:</strong> Advertising identifiers, device information, approximate location</li>
+                    <li><strong>Unity (LevelPlay, Unity Ads):</strong> Advertising identifiers, device information, approximate location based on IP address, ad views and clicks, diagnostics</li>
+                    <li><strong>Meta (Audience Network):</strong> Advertising identifiers, device information, IP address, ad views and clicks, crash and diagnostic data</li>
                     <li><strong>Firebase Analytics:</strong> App usage patterns, event data, crash reports</li>
                 </ul>
                 <p>Privacy policies of third-party services:</p>
                 <ul>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Play Services</a></li>
-                    <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob</a></li>
+                    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity</a></li>
+                    <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta</a></li>
                     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase</a></li>
                 </ul>
             </section>
@@ -94,7 +96,7 @@
                     <li><strong>Beverage Tracking Features:</strong> Storing user-entered beverage/drink data on local device</li>
                     <li><strong>Statistics and Insights:</strong> Analyzing drinking patterns (processed locally)</li>
                     <li><strong>App Improvement:</strong> Enhancing user experience, fixing bugs, optimizing performance</li>
-                    <li><strong>Advertising:</strong> Displaying relevant advertisements</li>
+                    <li><strong>Advertising:</strong> Displaying ads (see Section 11.1 for when they are personalized), measuring ad performance, preventing ad fraud</li>
                     <li><strong>Analytics and Statistics:</strong> Analyzing usage patterns, understanding feature adoption</li>
                     <li><strong>Crash and Error Detection:</strong> Monitoring app stability</li>
                 </ul>
@@ -111,7 +113,7 @@
                     <li>To perform service-related tasks</li>
                     <li>To assist us in analyzing how our service is used</li>
                 </ul>
-                <p>These third parties have access to your personal information only to perform tasks on our behalf and are obligated not to disclose or use it for any other purpose.</p>
+                <p>These third parties have access to your personal information only to perform tasks on our behalf and are obligated not to disclose or use it for any other purpose. However, our advertising partners, Unity and Meta, process the information listed in Section 11.1 under their own privacy policies.</p>
 
                 <h3>4.2 Legal Requirements</h3>
                 <p>We may disclose your personal information if required to do so by law or in response to:</p>
@@ -153,7 +155,7 @@
                     <li><strong>Advertising Data:</strong> Retained according to third-party advertising partners' policies</li>
                     <li><strong>Beverage Tracking Data:</strong> Stored on local device until deleted by user</li>
                 </ul>
-                <p><strong>Upon App Deletion:</strong> When you delete the app, all beverage tracking data stored on your device is permanently deleted. However, data already transmitted to third-party services (Google, AdMob) is handled according to their retention policies.</p>
+                <p><strong>Upon App Deletion:</strong> When you delete the app, all beverage tracking data stored on your device is permanently deleted. However, data already transmitted to third-party services (Google, Unity, Meta) is handled according to their retention policies.</p>
             </section>
 
             <section id="children-privacy">
@@ -195,6 +197,7 @@
                 <ul>
                     <li><strong>Google Servers:</strong> Located in the United States and other regions</li>
                     <li><strong>Firebase:</strong> Uses Google Cloud Platform infrastructure</li>
+                    <li><strong>Unity and Meta Servers:</strong> Located in the United States and other regions</li>
                 </ul>
                 <p>We ensure that appropriate safeguards are in place when your information is transferred to other countries. For EU users, we use Standard Contractual Clauses to protect your data.</p>
             </section>
@@ -202,20 +205,24 @@
             <section id="third-party-services">
                 <h2>11. Advertising and Third-Party Services</h2>
 
-                <h3>11.1 AdMob (Google)</h3>
-                <p>BottleLog uses Google AdMob to display advertisements. AdMob may collect the following information:</p>
+                <h3>11.1 Unity LevelPlay and Meta Audience Network</h3>
+                <p>BottleLog uses Unity LevelPlay to display ads from Unity (Unity Ads, ironSource) and Meta Audience Network. Unity and Meta may collect the following information:</p>
                 <ul>
-                    <li>Advertising identifiers (IDFA/AAID)</li>
-                    <li>Device information</li>
-                    <li>Approximate location</li>
-                    <li>Ad click and view data</li>
+                    <li>Advertising identifiers (AAID - Android, IDFA - iOS if you allow tracking) and other device identifiers</li>
+                    <li>Device information (model, OS version, screen size, language, etc.)</li>
+                    <li>IP address and the approximate location derived from it</li>
+                    <li>Ad view, click, and completion data, and app usage time</li>
+                    <li>Performance, crash, and diagnostic data from the ad SDKs</li>
                 </ul>
-                <p><strong>How to Opt-Out of Personalized Ads:</strong></p>
+                <p><strong>Earlier Versions:</strong> In app version 0.5.3 and earlier, ads are provided by Google AdMob, which may collect advertising identifiers, device information, approximate location, and ad view and click data. (<a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>)</p>
+                <p><strong>Rewarded Ads:</strong> To grant rewards correctly, the app sends Unity a random user ID that we assign, and our server receives confirmation that the ad was completed. Your name and email address are not sent.</p>
+                <p><strong>Your Choices About Personalized Ads:</strong> Whatever you choose, the app and ad rewards work the same.</p>
                 <ul>
-                    <li><strong>iOS:</strong> Settings > Privacy > Tracking > Turn off "Allow Apps to Request to Track"</li>
-                    <li><strong>Android:</strong> Settings > Google > Ads > Enable "Opt out of Ads Personalization"</li>
+                    <li><strong>iOS:</strong> The app asks for App Tracking Transparency permission. Ads are personalized only if you allow tracking; otherwise they are non-personalized. You can change this in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+                    <li><strong>Android:</strong> Ads may be personalized using your advertising ID. You can delete or reset it in Settings &gt; Privacy &gt; Ads; once deleted, the app and our advertising partners cannot use it. The menu location may vary by device.</li>
+                    <li><strong>Europe (EEA, UK, Switzerland):</strong> The app asks for your consent before requesting ads. If you decline, ads are non-personalized. You can change your choice at any time in the app's settings.</li>
                 </ul>
-                <p>More information: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob and Privacy</a></p>
+                <p>More information: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a>, <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></p>
 
                 <h3>11.2 Firebase Analytics</h3>
                 <p>BottleLog uses Google Firebase Analytics to collect app usage statistics.</p>
