@@ -33,15 +33,15 @@
     <main class="container">
         <article class="privacy-policy">
             <h1>Privacy Policy</h1>
-            <span class="last-updated">Last Updated: December 29, 2026</span>
+            <span class="last-updated">Last Updated: December 30, 2026</span>
 
             <div class="highlight-box">
-                <p><strong>Summary:</strong> MartSale has no sign-up or login, and we do not collect information that directly identifies you, such as your name or phone number. Your saved items and update history stay on your device and are never sent to our servers. Google Firebase provides usage analytics and crash reports, and Google AdMob provides ads, which are personalized only if you allow it.</p>
+                <p><strong>Summary:</strong> MartSale has no sign-up or login, and we do not collect information that directly identifies you, such as your name or phone number. Your saved items and update history stay on your device and are never sent to our servers. Google Firebase provides usage analytics and crash reports, and Unity (LevelPlay, Unity Ads) and Meta Audience Network provide ads. On iOS, your advertising identifier is used only if you allow tracking. No ads are shown in the EEA, the UK or Switzerland.</p>
             </div>
 
             <p>UniqBuild ("we", "us", "our") operates the MartSale app (the "Service"). This policy explains what information the Service processes and why.</p>
             <ul>
-                <li><strong>App Name:</strong> MartSale</li>
+                <li><strong>App Name:</strong> MartSale (코코장보기, formerly 마트할인, in Korean)</li>
                 <li><strong>App Type:</strong> Deals from Costco and Emart Traders flyers in one place</li>
                 <li><strong>Platform:</strong> iOS, Android</li>
                 <li><strong>Developer:</strong> Teukgeon Kwon (UniqBuild)</li>
@@ -75,9 +75,9 @@
                             <td>Until you delete the app or deny notification permission</td>
                         </tr>
                         <tr>
-                            <td>Advertising ID, IP address (approximate region)</td>
-                            <td>Showing ads (personalized only with your permission), fraud prevention</td>
-                            <td>Per Google's policies</td>
+                            <td>Advertising ID (on iOS, only if you allow tracking), IP address (approximate region), device information (model, OS version, language and similar), ad impressions and clicks</td>
+                            <td>Showing ads and measuring their performance, fraud prevention</td>
+                            <td>Per each advertising provider's policies (see the links in section 3)</td>
                         </tr>
                     </tbody>
                 </table>
@@ -102,7 +102,17 @@
                             <td>United States and other countries</td>
                         </tr>
                         <tr>
-                            <td>Google LLC (AdMob)</td>
+                            <td>Unity Technologies and its affiliates (LevelPlay, Unity Ads)</td>
+                            <td>Ad mediation, advertising and ad measurement</td>
+                            <td>United States, Israel and other countries</td>
+                        </tr>
+                        <tr>
+                            <td>Meta Platforms, Inc. (Audience Network)</td>
+                            <td>Advertising and ad measurement</td>
+                            <td>United States and other countries</td>
+                        </tr>
+                        <tr>
+                            <td>Google LLC (AdMob, app version 1.0.3 and earlier)</td>
                             <td>Advertising</td>
                             <td>United States and other countries</td>
                         </tr>
@@ -113,17 +123,22 @@
                         </tr>
                     </tbody>
                 </table>
-                <p>We do not sell or share your personal information with third parties. When you contact our product data server, your IP address is processed to deliver the request and is used only to provide the Service and to troubleshoot it.</p>
+                <p>We do not sell your personal information. The advertising providers collect the advertising information listed in section 1 directly through the ad SDKs in the app and use it under their own privacy policies. Beyond this, we do not share your personal information with third parties.</p>
+                <p>When you contact our product data server, your IP address is processed to deliver the request and is used only to provide the Service and to troubleshoot it.</p>
             </section>
 
             <section id="advertising">
                 <h2>3. Advertising</h2>
-                <p>Ads are personalized only if you allow it. Otherwise the Service shows non-personalized ads. In regions that require consent, such as the EEA and the UK, consent is requested through Google's consent form. Whatever you choose, you can keep using the Service.</p>
+                <p>From app version 1.0.4, ads are provided by Unity Ads, Meta Audience Network and others through Unity LevelPlay. In version 1.0.3 and earlier, Google AdMob provides non-personalized ads. Whatever you choose, you can keep using the Service.</p>
                 <ul>
-                    <li><strong>Android:</strong> Personalization follows your consent and your device's advertising ID settings. You can delete or reset your advertising ID in Settings &gt; Privacy &gt; Ads.</li>
-                    <li><strong>iOS:</strong> The app asks for App Tracking Transparency permission. Ads are personalized only if you allow tracking; if you decline, your advertising identifier (IDFA) is not used and ads are non-personalized. You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+                    <li><strong>Android:</strong> Personalization follows your device's advertising ID settings. You can delete or reset your advertising ID in Settings &gt; Privacy &gt; Ads.</li>
+                    <li><strong>iOS:</strong> The app asks for App Tracking Transparency permission. If you allow tracking, your advertising identifier (IDFA) may be linked with information collected from other companies' apps and websites for personalized ads and ad measurement. If you decline, ads are shown without using your IDFA. You can change this at any time in Settings &gt; Privacy &amp; Security &gt; Tracking.</li>
+                    <li><strong>EEA, UK and Switzerland:</strong> From version 1.0.4, no ads are shown and no ads are requested from advertising providers. Your region is determined on your device from its time zone and region settings.</li>
+                    <li><strong>Unity ads:</strong> Use the privacy icon shown on the ad to opt out of personalized ads or to request deletion of collected data.</li>
                 </ul>
                 <ul>
+                    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Game Player and App User Privacy Policy</a></li>
+                    <li><a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noopener noreferrer">Meta Privacy Policy</a></li>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
                     <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob and Privacy</a></li>
                     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></li>
@@ -165,7 +180,7 @@
 
             <section id="policy-changes">
                 <h2>10. Changes</h2>
-                <p>This policy is effective from December 8, 2026. We will post any changes on this page and in the app.</p>
+                <p>This policy is effective from December 30, 2026. In this update, the advertising providers changed to Unity and Meta, and the Korean app name changed to 코코장보기. We will post any changes on this page and in the app.</p>
             </section>
         </article>
     </main>
