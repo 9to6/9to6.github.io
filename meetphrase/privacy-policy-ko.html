@@ -35,7 +35,7 @@
     <main class="container">
         <article class="privacy-policy">
             <h1>개인정보보호방침</h1>
-            <span class="last-updated">최종 업데이트: 2026년 12월 5일</span>
+            <span class="last-updated">최종 업데이트: 2026년 12월 31일</span>
 
             <div class="highlight-box">
                 <p><strong>요약:</strong> MeetPhrase는 녹음, 자막, 번역, 노트, 북마크를 iPhone에만 저장합니다. 로그인이 없으며 이름, 이메일, Apple ID를 요구하지 않습니다. 클라우드 노트와 클라우드 실시간 번역은 기본적으로 꺼져 있고, 동의와 확인을 거친 경우에만 자막을 전송합니다. 사용 분석과 비정상 종료 보고서는 설정에서 끌 수 있으며, 광고는 무료 요금제에서만 표시됩니다.</p>
@@ -95,7 +95,7 @@
                 <p>오디오, 자막, 노트, 회의 제목, 회의 ID는 분석이나 충돌 보고에 전송되지 않습니다.</p>
 
                 <h3>2.5 광고</h3>
-                <p>무료 요금제에는 Google AdMob이 제공하는 배너 광고가 표시됩니다. 광고는 Google 동의 절차에서 허용된 경우에만 요청되며, 회의를 녹음하는 동안과 MeetPhrase Pro 및 Live 요금제에서는 표시되지 않습니다. AdMob은 기기 정보, iOS가 접근을 허용하는 경우 광고 식별자, 대략적인 위치, 광고 상호작용 데이터를 수집할 수 있습니다. 오디오, 자막, 노트, 제목은 광고 타겟팅에 사용되지 않습니다.</p>
+                <p>무료 요금제에는 Unity LevelPlay를 통해 Unity(Unity Ads, ironSource)의 배너 광고가 표시됩니다. EEA, 영국, 스위스에서는 광고를 요청하기 전에 앱이 맞춤 광고 동의를 먼저 묻습니다. 광고는 회의를 녹음하는 동안과 MeetPhrase Pro 및 Live 요금제에서는 표시되지 않습니다. Unity는 기기 정보, 운영체제가 접근을 허용하는 경우 광고 식별자, 대략적인 위치, 광고 상호작용 데이터, 진단 정보를 수집할 수 있습니다. 오디오, 자막, 노트, 제목은 광고 타겟팅에 사용되지 않습니다.</p>
 
                 <h3>2.6 앱 권한</h3>
                 <ul>
@@ -125,8 +125,8 @@
                 <p>당사는 본 방침에 설명된 목적으로만 다음 제공업체와 정보를 공유합니다:</p>
                 <ul>
                     <li><strong>Apple:</strong> 온디바이스 음성 인식, 번역, 텍스트 생성은 기기에서 실행됩니다. 클라우드 기능과 구독에는 App Attest, DeviceCheck, App Store 결제가 사용됩니다.</li>
-                    <li><strong>Google Firebase:</strong> 사용 분석 및 충돌 보고서</li>
-                    <li><strong>Google AdMob:</strong> 무료 요금제 배너 광고</li>
+                    <li><strong>Google Firebase:</strong> 사용 분석, 충돌 보고서, 앱의 광고 설정 전달(Remote Config)</li>
+                    <li><strong>Unity (LevelPlay, Unity Ads, ironSource):</strong> 무료 요금제 배너 광고. 이전 버전의 앱은 Google AdMob을 사용합니다</li>
                     <li><strong>AI 제공업체 (Google Gemini API, OpenAI API):</strong> 클라우드 노트 또는 클라우드 실시간 번역을 위해 귀하가 전송하기로 선택한 자막을 처리합니다</li>
                     <li><strong>Amazon Web Services (AWS):</strong> MeetPhrase 서버 호스팅</li>
                 </ul>
@@ -170,7 +170,7 @@
 
             <section id="cookies">
                 <h2>6. 쿠키 및 추적 기술</h2>
-                <p>앱은 브라우저 쿠키를 사용하지 않습니다. Firebase, AdMob 같은 제3자 SDK는 정보 수집과 서비스 개선을 위해 기기 식별자나 로컬 저장 식별자 같은 유사한 기술을 사용할 수 있습니다. 이는 본 방침에서 안내하는 설정으로 관리할 수 있습니다.</p>
+                <p>앱은 브라우저 쿠키를 사용하지 않습니다. Firebase, Unity 같은 제3자 SDK는 정보 수집과 서비스 개선을 위해 기기 식별자나 로컬 저장 식별자 같은 유사한 기술을 사용할 수 있습니다. 이는 본 방침에서 안내하는 설정으로 관리할 수 있습니다.</p>
             </section>
 
             <section id="data-security">
@@ -196,7 +196,7 @@
                     <li><strong>DeviceCheck 무료 체험 횟수:</strong> Apple이 기기별로 보관합니다. 앱이나 클라우드 계정을 삭제해도 초기화되지 않습니다.</li>
                     <li><strong>분석 데이터 (Firebase):</strong> 14개월 (Firebase 정책에 따름)</li>
                     <li><strong>충돌 보고서 (Crashlytics):</strong> 최대 90일 (Firebase 정책에 따름)</li>
-                    <li><strong>광고 데이터:</strong> Google의 정책에 따라 보관</li>
+                    <li><strong>광고 데이터:</strong> Unity의 정책에 따라 보관 (이전 버전은 Google의 정책)</li>
                 </ul>
                 <p><strong>앱 삭제 시:</strong> 앱을 삭제하면 기기에 저장된 데이터가 제거됩니다. 기기 계정이 생성되어 있다면 제11항에 따라 삭제할 때까지 MeetPhrase 서버에 남습니다. 제3자 서비스에 이미 수집된 데이터는 해당 서비스의 보관 정책에 따라 처리됩니다.</p>
             </section>
@@ -251,7 +251,7 @@
                     <li>계정 ID가 제거된 사용 기록(요금제 한도 적용을 위해 보관)</li>
                     <li>Apple DeviceCheck가 보관하는 무료 체험 횟수</li>
                     <li>Apple이 보관하는 결제 기록</li>
-                    <li>Firebase와 AdMob이 이미 수집한 데이터(해당 서비스의 보관 정책에 따름)</li>
+                    <li>Firebase와 광고 제공업체(Unity, 이전 버전은 Google AdMob)가 이미 수집한 데이터(해당 서비스의 보관 정책에 따름)</li>
                 </ul>
 
                 <h3>11.4 구독</h3>
@@ -263,7 +263,8 @@
                 <p>귀하의 정보는 귀하의 거주 국가 외부에 위치한 서버로 전송되어 처리될 수 있습니다:</p>
                 <ul>
                     <li><strong>MeetPhrase 서버 (meet.uniqbuild.co.kr):</strong> Amazon Web Services (AWS) 호스팅</li>
-                    <li><strong>Google (Firebase, AdMob, Gemini API):</strong> 미국 및 기타 지역에 위치</li>
+                    <li><strong>Google (Firebase, 이전 버전의 AdMob, Gemini API):</strong> 미국 및 기타 지역에 위치</li>
+                    <li><strong>Unity:</strong> 미국 및 기타 지역에 위치</li>
                     <li><strong>OpenAI:</strong> 미국에 위치</li>
                     <li><strong>Apple:</strong> 미국 및 기타 지역에 위치</li>
                 </ul>
@@ -273,24 +274,27 @@
             <section id="third-party-services">
                 <h2>13. 광고 및 제3자 서비스</h2>
 
-                <h3>13.1 AdMob (Google)</h3>
-                <p>MeetPhrase 무료 요금제는 Google AdMob을 사용하여 화면 하단에 배너 광고를 표시합니다. 필요한 지역(예: EEA, 영국, 규제 대상 미국 주)에서는 앱이 먼저 Google 동의 양식을 표시하고, 귀하의 선택이 있어야 광고를 요청합니다. AdMob은 다음 정보를 수집할 수 있습니다:</p>
+                <h3>13.1 Unity LevelPlay (Unity Ads, ironSource)</h3>
+                <p>MeetPhrase 무료 요금제는 Unity LevelPlay를 사용하여 화면 하단에 Unity(Unity Ads, ironSource)의 배너 광고를 표시합니다. EEA, 영국, 스위스에서는 앱이 먼저 동의 창을 표시하고, 귀하가 선택한 뒤에 광고를 요청합니다. 거부하면 맞춤이 아닌 광고가 표시되며 모든 기능은 그대로 사용할 수 있습니다. Unity는 다음 정보를 수집할 수 있습니다:</p>
                 <ul>
                     <li>기기 정보 (모델, 운영체제 버전, 화면 크기, 언어)</li>
-                    <li>광고 식별자 (iOS가 접근을 허용하는 경우)</li>
+                    <li>광고 식별자 (운영체제가 접근을 허용하는 경우)</li>
                     <li>IP 주소로 추정한 대략적인 위치</li>
                     <li>광고 조회, 클릭, 동의 선택</li>
+                    <li>진단 정보</li>
                 </ul>
                 <p><strong>광고 관리 방법:</strong></p>
                 <ul>
                     <li>광고가 제거되는 MeetPhrase Pro 또는 Live로 업그레이드</li>
-                    <li>앱의 설정 &rarr; 광고 &rarr; 광고 개인정보 옵션에서 동의 변경 또는 철회 (Google이 이 옵션을 제공하는 경우)</li>
-                    <li><strong>iOS:</strong> 설정 &gt; 개인정보 보호 &amp; 보안 &gt; 추적 &gt; "추적 허용 요청" 비활성화</li>
+                    <li>앱의 설정 &rarr; 광고 &rarr; 광고 개인정보 옵션에서 동의 변경 또는 철회 (EEA, 영국, 스위스)</li>
+                    <li><strong>iOS:</strong> 설정 &gt; 개인정보 보호 &amp; 보안 &gt; 추적 &gt; "앱이 추적을 요청하도록 허용" 비활성화</li>
+                    <li><strong>Android:</strong> 기기 설정의 광고 메뉴에서 광고 ID 삭제</li>
                 </ul>
-                <p>자세한 정보: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob 및 개인정보보호</a></p>
+                <p>자세한 정보: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></p>
+                <p>이 방침이 업데이트되기 전에 배포된 버전의 앱은 Google AdMob의 배너 광고를 표시하고 Google 동의 양식을 사용합니다. AdMob은 위와 같은 종류의 정보를 Google의 정책에 따라 처리합니다. 자세한 정보: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob 및 개인정보보호</a></p>
 
                 <h3>13.2 Firebase Analytics &amp; Crashlytics</h3>
-                <p>MeetPhrase는 Google Firebase Analytics와 Crashlytics를 사용하여 기능 사용 현황을 파악하고 충돌을 진단합니다.</p>
+                <p>MeetPhrase는 Google Firebase Analytics와 Crashlytics를 사용하여 기능 사용 현황을 파악하고 충돌을 진단합니다. 또한 Firebase Remote Config로 무료 요금제의 광고 설정을 받아오며, 이때 Firebase 설치 ID와 기본 기기 정보가 Google로 전송됩니다. 이 요청은 사용 분석 설정과 관계없이 이루어집니다.</p>
                 <p><strong>수집되는 정보:</strong></p>
                 <ul>
                     <li>세션 시간 및 빈도</li>
@@ -311,6 +315,7 @@
                 <h3>13.4 제3자 서비스의 개인정보보호방침</h3>
                 <ul>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google 개인정보처리방침</a></li>
+                    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity 개인정보처리방침</a></li>
                     <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob 및 개인정보보호</a></li>
                     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase 개인정보보호</a></li>
                     <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Google Gemini API 약관</a></li>
@@ -347,7 +352,7 @@
                     <li><strong>알 권리:</strong> 수집되는 개인정보의 카테고리 및 사용 목적을 알 권리</li>
                     <li><strong>삭제 요청:</strong> 수집된 개인정보 삭제 요청</li>
                     <li><strong>정정 요청:</strong> 부정확한 개인정보의 정정 요청</li>
-                    <li><strong>판매 거부:</strong> 당사는 개인정보를 판매하지 않습니다. 앱에서 제시하는 Google 동의 선택으로 맞춤 광고를 거부할 수 있습니다.</li>
+                    <li><strong>판매 거부:</strong> 당사는 개인정보를 판매하지 않습니다. iOS에서 추적을 허용하지 않거나 Android에서 광고 ID를 삭제하여 맞춤 광고를 거부할 수 있습니다.</li>
                     <li><strong>차별 금지:</strong> 권리 행사에 대한 차별적 대우 금지</li>
                 </ul>
 

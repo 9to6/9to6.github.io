@@ -35,7 +35,7 @@
     <main class="container">
         <article class="privacy-policy">
             <h1>Privacy Policy</h1>
-            <span class="last-updated">Last Updated: December 5, 2026</span>
+            <span class="last-updated">Last Updated: December 31, 2026</span>
 
             <div class="highlight-box">
                 <p><strong>Summary:</strong> MeetPhrase keeps your recordings, captions, translations, notes and bookmarks on your iPhone. There is no sign-in, and we do not ask for your name, email or Apple ID. Cloud notes and cloud live translation are off by default and send captions only after you consent and confirm. Usage analytics and crash reports can be turned off in Settings, and ads appear only on the free plan.</p>
@@ -95,7 +95,7 @@
                 <p>Audio, captions, notes, meeting titles and meeting IDs are never sent to analytics or crash reporting.</p>
 
                 <h3>2.5 Advertising</h3>
-                <p>The free plan shows banner ads served by Google AdMob. Ads are requested only after the Google consent flow allows them, and are hidden while a meeting is being recorded and on the MeetPhrase Pro and Live plans. AdMob may collect device information, advertising identifiers where iOS permits access, approximate location and ad interaction data. Audio, captions, notes and titles are never used for targeting.</p>
+                <p>The free plan shows banner ads from Unity (Unity Ads, ironSource) through Unity LevelPlay. In the EEA, the UK and Switzerland, the app asks for your choice on personalized ads before requesting any ads. Ads are hidden while a meeting is being recorded and on the MeetPhrase Pro and Live plans. Unity may collect device information, advertising identifiers where the operating system permits access, approximate location, ad interaction data and diagnostics. Audio, captions, notes and titles are never used for targeting.</p>
 
                 <h3>2.6 App Permissions</h3>
                 <ul>
@@ -125,8 +125,8 @@
                 <p>We share information only with the following providers, for the purposes described in this policy:</p>
                 <ul>
                     <li><strong>Apple:</strong> On-device speech recognition, translation and text generation run on your device. App Attest, DeviceCheck and App Store billing are used for cloud features and subscriptions.</li>
-                    <li><strong>Google Firebase:</strong> Usage analytics and crash reports</li>
-                    <li><strong>Google AdMob:</strong> Banner ads on the free plan</li>
+                    <li><strong>Google Firebase:</strong> Usage analytics, crash reports and delivery of the app's ad settings (Remote Config)</li>
+                    <li><strong>Unity (LevelPlay, Unity Ads, ironSource):</strong> Banner ads on the free plan. Earlier versions of the app use Google AdMob</li>
                     <li><strong>AI providers (Google Gemini API, OpenAI API):</strong> They process the captions that you choose to send for cloud notes or cloud live translation</li>
                     <li><strong>Amazon Web Services (AWS):</strong> Hosting for the MeetPhrase server</li>
                 </ul>
@@ -170,7 +170,7 @@
 
             <section id="cookies">
                 <h2>6. Cookies and Tracking Technologies</h2>
-                <p>The app does not use browser cookies. Third-party SDKs such as Firebase and AdMob may use similar technologies, including device identifiers and locally stored identifiers, to collect information and improve their services. You can control these through the settings described in this policy.</p>
+                <p>The app does not use browser cookies. Third-party SDKs such as Firebase and Unity may use similar technologies, including device identifiers and locally stored identifiers, to collect information and improve their services. You can control these through the settings described in this policy.</p>
             </section>
 
             <section id="data-security">
@@ -196,7 +196,7 @@
                     <li><strong>DeviceCheck free-trial count:</strong> Kept by Apple for your device. It is not reset when you delete the app or your cloud account.</li>
                     <li><strong>Analytics data (Firebase):</strong> 14 months (according to Firebase policy)</li>
                     <li><strong>Crash reports (Crashlytics):</strong> Up to 90 days (according to Firebase policy)</li>
-                    <li><strong>Advertising data:</strong> Retained according to Google's policies</li>
+                    <li><strong>Advertising data:</strong> Retained according to Unity's policies (Google's policies for earlier versions)</li>
                 </ul>
                 <p><strong>Upon App Deletion:</strong> When you delete the app, data stored on your device is removed. If a device account was created, it remains on the MeetPhrase server until it is deleted as described in Section 11. Data already collected by third-party services is handled according to their retention policies.</p>
             </section>
@@ -251,7 +251,7 @@
                     <li>Usage records with the account ID removed, kept to apply plan limits</li>
                     <li>The free-trial count kept by Apple DeviceCheck</li>
                     <li>Billing records kept by Apple</li>
-                    <li>Data already collected by Firebase and AdMob, handled under their retention policies</li>
+                    <li>Data already collected by Firebase and the ad provider (Unity, or Google AdMob in earlier versions), handled under their retention policies</li>
                 </ul>
 
                 <h3>11.4 Subscription</h3>
@@ -263,7 +263,8 @@
                 <p>Your information may be transferred to and processed on servers located outside your country of residence:</p>
                 <ul>
                     <li><strong>MeetPhrase server (meet.uniqbuild.co.kr):</strong> Hosted on Amazon Web Services (AWS)</li>
-                    <li><strong>Google (Firebase, AdMob, Gemini API):</strong> Located in the United States and other regions</li>
+                    <li><strong>Google (Firebase, AdMob in earlier versions, Gemini API):</strong> Located in the United States and other regions</li>
+                    <li><strong>Unity:</strong> Located in the United States and other regions</li>
                     <li><strong>OpenAI:</strong> Located in the United States</li>
                     <li><strong>Apple:</strong> Located in the United States and other regions</li>
                 </ul>
@@ -273,24 +274,27 @@
             <section id="third-party-services">
                 <h2>13. Advertising and Third-Party Services</h2>
 
-                <h3>13.1 AdMob (Google)</h3>
-                <p>The free plan of MeetPhrase uses Google AdMob to display banner ads at the bottom of the screen. Where required (for example in the EEA, the UK and regulated US states), the app first shows a Google consent form and waits for your choice before requesting ads. AdMob may collect the following information:</p>
+                <h3>13.1 Unity LevelPlay (Unity Ads, ironSource)</h3>
+                <p>The free plan of MeetPhrase uses Unity LevelPlay to display banner ads from Unity (Unity Ads, ironSource) at the bottom of the screen. In the EEA, the UK and Switzerland, the app first shows a consent form and waits for your choice before requesting ads. If you decline, ads are not personalized and every feature still works. Unity may collect the following information:</p>
                 <ul>
                     <li>Device information (model, operating system version, screen size, language)</li>
-                    <li>Advertising identifiers, where iOS permits access</li>
+                    <li>Advertising identifiers, where the operating system permits access</li>
                     <li>Approximate location derived from IP address</li>
                     <li>Ad views, clicks and your consent choices</li>
+                    <li>Diagnostics</li>
                 </ul>
                 <p><strong>How to Control Ads:</strong></p>
                 <ul>
                     <li>Upgrade to MeetPhrase Pro or Live, which removes ads</li>
-                    <li>Open Settings &rarr; Ads &rarr; Ad privacy options in the app to change or withdraw your consent, where Google offers this option</li>
+                    <li>Open Settings &rarr; Ads &rarr; Ad privacy options in the app to change or withdraw your consent (EEA, UK and Switzerland)</li>
                     <li><strong>iOS:</strong> Settings &gt; Privacy &amp; Security &gt; Tracking &gt; Turn off "Allow Apps to Request to Track"</li>
+                    <li><strong>Android:</strong> Delete the advertising ID in the Ads menu of your device settings</li>
                 </ul>
-                <p>More information: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob and Privacy</a></p>
+                <p>More information: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></p>
+                <p>Versions of the app released before this policy update show banner ads from Google AdMob and use a Google consent form. AdMob handles the same kinds of information under Google's policies. More information: <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob and Privacy</a></p>
 
                 <h3>13.2 Firebase Analytics &amp; Crashlytics</h3>
-                <p>MeetPhrase uses Google Firebase Analytics and Crashlytics to understand feature usage and to diagnose crashes.</p>
+                <p>MeetPhrase uses Google Firebase Analytics and Crashlytics to understand feature usage and to diagnose crashes. It also uses Firebase Remote Config to receive ad settings for the free plan, which sends a Firebase installation ID and basic device information to Google. This request does not depend on the usage analytics setting.</p>
                 <p><strong>Information Collected:</strong></p>
                 <ul>
                     <li>Session duration and frequency</li>
@@ -311,6 +315,7 @@
                 <h3>13.4 Privacy Policies of Third-Party Services</h3>
                 <ul>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
+                    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
                     <li><a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">AdMob and Privacy</a></li>
                     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></li>
                     <li><a href="https://ai.google.dev/gemini-api/terms" target="_blank" rel="noopener noreferrer">Google Gemini API Terms</a></li>
@@ -347,7 +352,7 @@
                     <li><strong>Right to Know:</strong> The right to know what personal information is being collected and how it is used</li>
                     <li><strong>Right to Delete:</strong> The right to request deletion of collected personal information</li>
                     <li><strong>Right to Correct:</strong> The right to request correction of inaccurate personal information</li>
-                    <li><strong>Right to Opt-Out:</strong> We do not sell your personal information. You can opt out of personalized advertising through the Google consent choices presented in the app.</li>
+                    <li><strong>Right to Opt-Out:</strong> We do not sell your personal information. You can opt out of personalized advertising by not allowing tracking on iOS or by deleting the advertising ID on Android.</li>
                     <li><strong>Non-Discrimination:</strong> The right not to receive discriminatory treatment for exercising these rights</li>
                 </ul>
 
