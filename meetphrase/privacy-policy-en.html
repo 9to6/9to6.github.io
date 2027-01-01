@@ -38,18 +38,18 @@
             <span class="last-updated">Last Updated: January 1, 2027</span>
 
             <div class="highlight-box">
-                <p><strong>Summary:</strong> MeetPhrase keeps your recordings, captions, translations, notes and bookmarks on your iPhone. There is no sign-in, and we do not ask for your name, email or Apple ID. Cloud notes and cloud live translation are off by default and send captions only after you consent and confirm. Usage analytics and crash reports can be turned off in Settings, and ads appear only on the free plan.</p>
+                <p><strong>Summary:</strong> MeetPhrase keeps your recordings, captions, translations, notes and bookmarks only on the device you use, either an iPhone or an Android phone. There is no sign-in, and we do not ask for your name, email, Apple ID or Google Account. Cloud notes and cloud live translation are off by default and send captions only after you consent and confirm. Usage analytics and crash reports can be turned off in Settings, and ads appear only on the free plan.</p>
             </div>
 
             <section id="introduction">
                 <h2>1. Introduction</h2>
                 <p>Teukgeon Kwon ("Developer", "we", "us", "our") provides MeetPhrase ("App", "Service") as a free app with optional in-app subscriptions (MeetPhrase Pro and MeetPhrase Live) and advertisements on the free plan. This service is provided "as is."</p>
-                <p>This Privacy Policy explains how information is collected, used, and shared when you use the MeetPhrase app and its Apple Watch companion. By using this app, you agree to the collection and use of information as described in this policy.</p>
+                <p>This Privacy Policy explains how information is collected, used, and shared when you use the MeetPhrase app for iOS and Android and its Apple Watch companion. By using this app, you agree to the collection and use of information as described in this policy.</p>
                 <p><strong>App Information:</strong></p>
                 <ul>
                     <li><strong>App Name:</strong> MeetPhrase</li>
                     <li><strong>App Type:</strong> Live English captions, translation, meeting notes and business English learning for workplace meetings</li>
-                    <li><strong>Platform:</strong> iOS (App Store), with an Apple Watch companion app</li>
+                    <li><strong>Platform:</strong> iOS (App Store, with an Apple Watch companion app) and Android (Google Play)</li>
                     <li><strong>Developer:</strong> Teukgeon Kwon (UniqBuild)</li>
                 </ul>
             </section>
@@ -58,20 +58,20 @@
                 <h2>2. Information We Collect</h2>
 
                 <h3>2.1 Information Stored Only on Your Device</h3>
-                <p>The following information is created and stored locally on your iPhone and is <strong>not collected by us</strong>:</p>
+                <p>The following information is created and stored locally on your device and is <strong>not collected by us</strong>:</p>
                 <ul>
-                    <li><strong>Meeting audio:</strong> Recordings made with the iPhone or Apple Watch microphone, and copies of audio files you choose to import</li>
+                    <li><strong>Meeting audio:</strong> Recordings made with your phone or Apple Watch microphone, and copies of audio files you choose to import</li>
                     <li><strong>Captions and translations:</strong> English captions with timestamps, and their translations (Korean, Japanese, Spanish or Simplified Chinese)</li>
                     <li><strong>Meeting titles and bookmarks:</strong> Titles you enter, and captions or expressions you mark</li>
                     <li><strong>Meeting notes and expressions:</strong> Summaries, topics, decisions, action items, open questions and business English expressions</li>
                     <li><strong>Settings:</strong> Preferences such as the caption language, cloud choices and playback gain</li>
                 </ul>
-                <p>This data is protected with iOS data protection, is excluded from iCloud and computer backups, and is never synced to our servers. It stays on your device until you delete a meeting in the app or delete the app. Recordings made on Apple Watch are transferred to your paired iPhone and removed from the Watch after the iPhone confirms that they are stored.</p>
+                <p>This data is never synced to our servers. On iPhone, it is protected with iOS data protection and excluded from iCloud and computer backups. On Android, it is kept in app-private storage that other apps cannot access, and recordings and the meeting database are excluded from Android cloud backup and device-to-device transfer. It stays on your device until you delete a meeting in the app or delete the app. Recordings made on Apple Watch are transferred to your paired iPhone and removed from the Watch after the iPhone confirms that they are stored.</p>
 
                 <h3>2.2 Information You Choose to Send to Our Cloud (Optional)</h3>
                 <p>Cloud features are <strong>off by default</strong>. Nothing is sent automatically or as a fallback, and audio is never uploaded.</p>
                 <ul>
-                    <li><strong>Cloud notes:</strong> After you turn on Cloud notes, accept the consent sheet and confirm a request, the app sends the English caption text and timestamps of that one meeting, the target language, the model you selected and a DeviceCheck token used to check the free trial. On the free plan, only the first minutes allowed by the plan are sent.</li>
+                    <li><strong>Cloud notes:</strong> After you turn on Cloud notes, accept the consent sheet and confirm a request, the app sends the English caption text and timestamps of that one meeting, the target language, the model you selected and a device verification token (DeviceCheck on iPhone, Play Integrity on Android) used to check the free trial. On the free plan, only the first minutes allowed by the plan are sent.</li>
                     <li><strong>Cloud live translation (MeetPhrase Live):</strong> Only if you turn on Cloud translation before recording, the app sends each finished English caption and up to eight preceding captions for context while you record, together with a random session ID for the recording and the target language.</li>
                 </ul>
                 <p>Translated captions, audio, notes and other meetings are never sent.</p>
@@ -79,17 +79,17 @@
                 <h3>2.3 Device Account and Subscription Information (Cloud Features Only)</h3>
                 <p>There is no sign-in. If you use a cloud feature, the following information is created or received:</p>
                 <ul>
-                    <li><strong>Device account:</strong> Apple App Attest proves that requests come from the genuine MeetPhrase app on your iPhone. The server stores the App Attest key ID and assigns a random account ID.</li>
-                    <li><strong>Free-trial count:</strong> A DeviceCheck token lets the server ask Apple whether this iPhone has already used the free trial. Apple keeps a count (0 to 3) for your device that remains after the app is deleted.</li>
-                    <li><strong>Session tokens:</strong> A short-lived access token and a refresh token, stored only in the iPhone Keychain and not included in backups.</li>
-                    <li><strong>Subscription status:</strong> If you subscribe, the app sends the signed App Store transaction so that the server can verify it. It contains the product ID, purchase and expiry dates, and transaction identifiers. Renewals, expiry and refunds are also applied through App Store Server Notifications. Your Apple ID, name and email are not shared with us.</li>
+                    <li><strong>Device account:</strong> We verify that requests come from the genuine MeetPhrase app on a real device. iPhone uses Apple App Attest, and the server stores the App Attest key ID. Android uses Google Play Integrity, and the server checks the token sent by the app with Google. The server assigns a random account ID.</li>
+                    <li><strong>Free-trial count:</strong> The server asks Apple (DeviceCheck) or Google (Play Integrity) whether this device has already used the free trial. Apple or Google keeps a count (0 to 3) for your device that remains after the app is deleted. On Android, this applies only where the free trial is offered.</li>
+                    <li><strong>Session tokens:</strong> A short-lived access token and a refresh token, stored only in the Keychain on iPhone or in app-private storage on Android, and not included in backups.</li>
+                    <li><strong>Subscription status:</strong> If you subscribe, the app sends the signed App Store transaction, or the Google Play purchase token and product ID, so that the server can verify it. The information verified this way includes the product ID, purchase and expiry dates, and transaction identifiers. Renewals, expiry and refunds are also applied through App Store Server Notifications or Google Play real-time developer notifications. On Android, the random account ID is passed to Google Play to link the purchase to your device account. Your Apple ID, Google Account, name and email are not shared with us.</li>
                     <li><strong>Usage records:</strong> Request counts, token counts, estimated cost, status and live-translation minutes for your account, used to apply plan limits. They do not include captions or notes.</li>
                 </ul>
 
                 <h3>2.4 Usage Analytics and Crash Reports</h3>
                 <p>The app uses Google Firebase Analytics and Crashlytics. Both are on by default and can be turned off at any time in Settings &rarr; Usage data and diagnostics.</p>
                 <ul>
-                    <li><strong>Firebase Analytics:</strong> App version, iPhone model, iOS version, region and language, screens viewed, and feature events such as starting or finishing a recording, meeting length in minutes, the number of captions, importing audio or generating notes</li>
+                    <li><strong>Firebase Analytics:</strong> App version, device model, operating system version, region and language, screens viewed, and feature events such as starting or finishing a recording, meeting length in minutes, the number of captions, importing audio or generating notes</li>
                     <li><strong>Firebase Crashlytics:</strong> Crash reports with stack traces, and non-fatal error reports with error domains and codes</li>
                 </ul>
                 <p>Audio, captions, notes, meeting titles and meeting IDs are never sent to analytics or crash reporting.</p>
@@ -99,7 +99,8 @@
 
                 <h3>2.6 App Permissions</h3>
                 <ul>
-                    <li><strong>Microphone (iPhone and Apple Watch):</strong> Used only to record after you tap Start recording</li>
+                    <li><strong>Microphone (iPhone, Android and Apple Watch):</strong> Used only to record after you tap Start recording</li>
+                    <li><strong>Notifications (Android):</strong> Used to show elapsed time and a Stop button while recording</li>
                     <li><strong>Files:</strong> The system file picker is used only for audio files that you choose to import</li>
                 </ul>
                 <p>MeetPhrase does not ask for access to your contacts, photos, camera or precise location.</p>
@@ -124,7 +125,8 @@
                 <h3>4.1 Service Providers</h3>
                 <p>We share information only with the following providers, for the purposes described in this policy:</p>
                 <ul>
-                    <li><strong>Apple:</strong> On-device speech recognition, translation and text generation run on your device. App Attest, DeviceCheck and App Store billing are used for cloud features and subscriptions.</li>
+                    <li><strong>Apple (iPhone):</strong> On-device speech recognition, translation and text generation run on your device. App Attest, DeviceCheck and App Store billing are used for cloud features and subscriptions.</li>
+                    <li><strong>Google (Android):</strong> On-device speech recognition, ML Kit translation and ML Kit text generation run on your device. Play Integrity and Google Play billing are used for cloud features and subscriptions.</li>
                     <li><strong>Google Firebase:</strong> Usage analytics, crash reports and delivery of the app's ad settings (Remote Config)</li>
                     <li><strong>Unity (LevelPlay, Unity Ads, ironSource):</strong> Banner and full-screen ads on the free plan. Earlier versions of the app use Google AdMob</li>
                     <li><strong>AI providers (Google Gemini API, OpenAI API):</strong> They process the captions that you choose to send for cloud notes or cloud live translation</li>
@@ -152,7 +154,7 @@
 
                 <h3>5.1 What Is Sent</h3>
                 <ul>
-                    <li><strong>Cloud notes:</strong> The numbered English caption lines (text and start time) of the selected meeting, the target language (Japanese, Spanish or Simplified Chinese when selected; Korean is the default), the selected model and a DeviceCheck token</li>
+                    <li><strong>Cloud notes:</strong> The numbered English caption lines (text and start time) of the selected meeting, the target language (Japanese, Spanish or Simplified Chinese when selected; Korean is the default), the selected model and a device verification token (DeviceCheck or Play Integrity)</li>
                     <li><strong>Cloud live translation:</strong> Each finished English caption, up to eight preceding captions, a random session ID, the target language and the AI provider you agreed to</li>
                 </ul>
                 <p>Audio, translated captions and other meetings are never sent.</p>
@@ -177,9 +179,9 @@
                 <h2>7. Data Security</h2>
                 <p>We strive to protect your information and use commercially acceptable means to protect it. These measures include:</p>
                 <ul>
-                    <li><strong>On-device protection:</strong> Recordings and the app database use iOS data protection and are excluded from backups. Session tokens are stored in the Keychain.</li>
+                    <li><strong>On-device protection:</strong> Recordings and the app database are excluded from backups. iPhone uses iOS data protection and stores session tokens in the Keychain. Android keeps recordings, the database and session tokens in app-private storage that other apps cannot access.</li>
                     <li><strong>Encrypted data transmission (HTTPS/TLS)</strong> for all communication with the MeetPhrase server</li>
-                    <li><strong>Device verification:</strong> App Attest ensures that only the genuine app on a real iPhone can create a device account</li>
+                    <li><strong>Device verification:</strong> App Attest (iPhone) and Play Integrity (Android) ensure that only the genuine app on a real device can create a device account</li>
                     <li><strong>No content storage:</strong> The MeetPhrase server does not store captions, translations or notes</li>
                 </ul>
                 <p>However, no method of transmission over the internet or electronic storage is 100% secure. We cannot guarantee absolute security.</p>
@@ -193,7 +195,7 @@
                     <li><strong>Captions sent to the cloud:</strong> Processed in memory and not stored on the MeetPhrase server. The AI providers handle them according to their API terms.</li>
                     <li><strong>Device account, tokens and subscription record:</strong> Kept until you delete your cloud data or ask us to delete it</li>
                     <li><strong>Usage records:</strong> After account deletion, request counts, token counts and costs remain with the account ID removed, so that plan limits cannot be reset by registering again</li>
-                    <li><strong>DeviceCheck free-trial count:</strong> Kept by Apple for your device. It is not reset when you delete the app or your cloud account.</li>
+                    <li><strong>Free-trial count:</strong> Kept by Apple (DeviceCheck) or Google (Play Integrity) for your device. It is not reset when you delete the app or your cloud account.</li>
                     <li><strong>Analytics data (Firebase):</strong> 14 months (according to Firebase policy)</li>
                     <li><strong>Crash reports (Crashlytics):</strong> Up to 90 days (according to Firebase policy)</li>
                     <li><strong>Advertising data:</strong> Retained according to Unity's policies (Google's policies for earlier versions)</li>
@@ -241,7 +243,7 @@
                 <h2>11. Deleting Your Data</h2>
 
                 <h3>11.1 Meetings on Your Device</h3>
-                <p>Swipe left on a meeting in the Meetings list, or open the meeting and tap Delete meeting. This permanently removes the recording, captions and notes of that meeting. To remove all local data, including settings and bookmarks, delete the app.</p>
+                <p>On iPhone, swipe left on a meeting in the Meetings list. On Android, tap the trash icon in the list. On either device, you can also open the meeting and tap Delete meeting. This permanently removes the recording, captions and notes of that meeting. To remove all local data, including settings and bookmarks, delete the app.</p>
 
                 <h3>11.2 Cloud Account</h3>
                 <p>In the Settings tab, tap Delete cloud data (shown under Cloud notes when cloud notes are on) and confirm. This deletes your device account and session tokens from the MeetPhrase server and turns Cloud notes off. You can also request deletion by email (see Section 17).</p>
@@ -249,13 +251,13 @@
                 <h3>11.3 What Remains After Cloud Deletion</h3>
                 <ul>
                     <li>Usage records with the account ID removed, kept to apply plan limits</li>
-                    <li>The free-trial count kept by Apple DeviceCheck</li>
-                    <li>Billing records kept by Apple</li>
+                    <li>The free-trial count kept by Apple (DeviceCheck) or Google (Play Integrity)</li>
+                    <li>Billing records kept by Apple or Google</li>
                     <li>Data already collected by Firebase and the ad provider (Unity, or Google AdMob in earlier versions), handled under their retention policies</li>
                 </ul>
 
                 <h3>11.4 Subscription</h3>
-                <p>Deleting your cloud account does not cancel a subscription. Manage or cancel subscriptions in the App Store or in iOS Settings.</p>
+                <p>Deleting your cloud account does not cancel a subscription. Manage or cancel subscriptions in the App Store or iOS Settings on iPhone, or in Payments &amp; subscriptions in Google Play on Android.</p>
             </section>
 
             <section id="international-transfer">
@@ -263,7 +265,7 @@
                 <p>Your information may be transferred to and processed on servers located outside your country of residence:</p>
                 <ul>
                     <li><strong>MeetPhrase server (meet.uniqbuild.co.kr):</strong> Hosted on Amazon Web Services (AWS)</li>
-                    <li><strong>Google (Firebase, AdMob in earlier versions, Gemini API):</strong> Located in the United States and other regions</li>
+                    <li><strong>Google (Firebase, Google Play, ML Kit, AdMob in earlier versions, Gemini API):</strong> Located in the United States and other regions</li>
                     <li><strong>Unity:</strong> Located in the United States and other regions</li>
                     <li><strong>OpenAI:</strong> Located in the United States</li>
                     <li><strong>Apple:</strong> Located in the United States and other regions</li>
@@ -298,7 +300,7 @@
                 <p><strong>Information Collected:</strong></p>
                 <ul>
                     <li>Session duration and frequency</li>
-                    <li>Device information (iPhone model, iOS version, app version)</li>
+                    <li>Device information (device model, operating system version, app version)</li>
                     <li>Region and language settings</li>
                     <li>In-app events (screen views, recording started or finished, meeting minutes and caption counts, audio imported, notes generated or failed, meeting deleted)</li>
                     <li>Crash reports with stack traces, and non-fatal error reports with error domains and codes</li>
@@ -308,9 +310,11 @@
                 <p><strong>How to Opt Out:</strong> Turn off Usage analytics and Crash reports in Settings &rarr; Usage data and diagnostics</p>
                 <p>More information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></p>
 
-                <h3>13.3 Apple Services</h3>
-                <p>Speech recognition, caption translation and on-device notes run with Apple frameworks on your device. If you download English speech or translation languages, they are downloaded from Apple. Apple documents that translation processes text on-device and that iOS may collect usage metrics that exclude the text itself. App Attest, DeviceCheck and App Store billing are provided by Apple and governed by Apple's Privacy Policy.</p>
+                <h3>13.3 Apple and Google Device Services</h3>
+                <p><strong>iPhone:</strong> Speech recognition, caption translation and on-device notes run with Apple frameworks on your device. If you download English speech or translation languages, they are downloaded from Apple. Apple documents that translation processes text on-device and that iOS may collect usage metrics that exclude the text itself. App Attest, DeviceCheck and App Store billing are provided by Apple and governed by Apple's Privacy Policy.</p>
                 <p>More information: <a href="https://www.apple.com/privacy/" target="_blank" rel="noopener noreferrer">Apple Privacy Policy</a></p>
+                <p><strong>Android:</strong> Speech recognition uses Android's on-device speech recognition, and caption translation and on-device notes use Google ML Kit on your device. If you download speech or translation languages, they are downloaded from your device's speech service or from Google. Google states that ML Kit does not send the input text or results to Google and that it may collect device and app information and performance and usage metrics. Play Integrity and Google Play billing are provided by Google and governed by Google's Privacy Policy.</p>
+                <p>More information: <a href="https://developers.google.com/ml-kit/terms" target="_blank" rel="noopener noreferrer">ML Kit Terms &amp; Privacy</a></p>
 
                 <h3>13.4 Privacy Policies of Third-Party Services</h3>
                 <ul>
