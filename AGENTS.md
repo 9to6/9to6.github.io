@@ -27,7 +27,7 @@ UniqBuild 앱 포트폴리오의 공식 정적 웹사이트 저장소입니다. 
 | `when-stars-light-up/` | When Stars Light Up 정책·지원 | `projects/when-stars-light-up` |
 | `wallfit/` | WallFit 정책·지원 | — |
 | `find-difference/` | 틀린그림찾기 정책·지원 | `private/findout_difference` |
-| `cinema-one-plus/` | Cinema One Plus 정책·지원 | — |
+| `cinema-one-plus/` | Cinema One Plus 정책·지원 | `projects/cinema-oneplus` |
 | `meetphrase/` | MeetPhrase 정책·지원 | — |
 
 ## 수정 규칙
