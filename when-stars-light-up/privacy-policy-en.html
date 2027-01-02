@@ -26,10 +26,10 @@
     <main class="container">
         <article class="privacy-policy">
             <h1>Privacy Policy</h1>
-            <span class="last-updated">Last Updated: December 29, 2026</span>
+            <span class="last-updated">Last Updated: January 2, 2027</span>
 
             <div class="highlight-box">
-                <p><strong>Summary:</strong> Starlight on the Way Home has no sign-up or login, and we do not collect information that directly identifies you, such as your name or email address. Your game progress stays on your device and is never sent to our servers. Google Firebase provides usage analytics and crash reports, and Google AdMob provides optional rewarded ads. Ads are personalized only if you allow it: on iOS through App Tracking Transparency, and on Android according to your consent and device ad settings. Otherwise ads are non-personalized.</p>
+                <p><strong>Summary:</strong> Starlight on the Way Home has no sign-up or login, and we do not collect information that directly identifies you, such as your name or email address. Your game progress stays on your device and is never sent to our servers. Google Firebase provides usage analytics and crash reports, and Unity LevelPlay (Unity Ads, ironSource) provides optional rewarded ads. Ads are personalized only if you allow it: on iOS through App Tracking Transparency, and on Android according to your consent and device ad settings. Otherwise ads are non-personalized.</p>
             </div>
 
             <p>UniqBuild ("we", "us", "our") operates the Starlight on the Way Home game (the "Service"). This policy explains what information the Service processes and why.</p>
@@ -48,7 +48,7 @@
                     <tbody>
                         <tr><td>Device information (OS version, model), in-game events such as starting and clearing a stage, app instance ID</td><td>Usage analytics to improve the game</td><td>Up to 14 months from collection (Firebase Analytics setting)</td></tr>
                         <tr><td>Crash logs and diagnostics</td><td>Finding and fixing errors</td><td>90 days from collection</td></tr>
-                        <tr><td>Device identifiers (Android: advertising ID; iOS: advertising identifier (IDFA) only if you allow tracking, and identifier for vendor), IP address (approximate region), ad impressions and interactions</td><td>Showing rewarded ads (personalized only with your permission), frequency capping, ad measurement, fraud prevention</td><td>Per Google's policies</td></tr>
+                        <tr><td>Device identifiers (Android: advertising ID; iOS: advertising identifier (IDFA) only if you allow tracking, and identifier for vendor), IP address (approximate region), ad impressions and interactions, crash and performance diagnostics from the ad SDK</td><td>Showing rewarded ads (personalized only with your permission), frequency capping, ad measurement, fraud prevention</td><td>Per Unity's policies (Google's policies for earlier versions of the app)</td></tr>
                     </tbody>
                 </table>
                 <p>Your game progress, star coins, room decorations, outfits, and volume, language and difficulty settings are stored only on your device and are never sent to our servers. Firebase Analytics is configured not to collect advertising identifiers.</p>
@@ -61,7 +61,8 @@
                     <thead><tr><th>Provider</th><th>Purpose</th><th>Location</th></tr></thead>
                     <tbody>
                         <tr><td>Google LLC (Firebase)</td><td>Analytics, crash reporting</td><td>United States and other countries</td></tr>
-                        <tr><td>Google LLC (AdMob)</td><td>Advertising</td><td>United States and other countries</td></tr>
+                        <tr><td>Unity Technologies, ironSource (Unity LevelPlay, Unity Ads)</td><td>Advertising</td><td>United States and other countries</td></tr>
+                        <tr><td>Google LLC (AdMob)</td><td>Advertising in earlier versions of the app</td><td>United States and other countries</td></tr>
                     </tbody>
                 </table>
                 <p>We do not sell your personal information.</p>
@@ -71,11 +72,12 @@
                 <h2>3. Advertising and your choices</h2>
                 <p>Ads play only when you choose to watch one for a reward. You can finish the whole game without watching any ads.</p>
                 <ul>
-                    <li><strong>Tracking and personalized ads:</strong> On iOS, the app asks for App Tracking Transparency permission after the Google consent step. If you allow tracking, the advertising identifier (IDFA) is used to show more relevant ads. If you decline, the IDFA is not used and ads are non-personalized. You can change this at any time in Settings › Privacy &amp; Security › Tracking. On Android, personalization follows your consent and the advertising ID settings on your device (Settings › Privacy › Ads). You can still play the game and watch rewarded ads whatever you choose.</li>
-                    <li><strong>EEA, UK and other regions that require consent:</strong> Consent is requested through Google's consent form. You can change your choice from the ad consent button in the game's settings.</li>
+                    <li><strong>Tracking and personalized ads:</strong> On iOS, the app asks for App Tracking Transparency permission after the consent step, where one is required. If you allow tracking, the advertising identifier (IDFA) is used to show more relevant ads. If you decline, the IDFA is not used and ads are non-personalized. You can change this at any time in Settings › Privacy &amp; Security › Tracking. On Android, personalization follows your consent and the advertising ID settings on your device (Settings › Privacy › Ads). You can still play the game and watch rewarded ads whatever you choose.</li>
+                    <li><strong>EEA, UK and Switzerland:</strong> The app asks for your consent before any ads load. If you decline, ads are non-personalized. You can change your choice at any time from Ad Privacy Settings in the game's settings. Earlier versions of the app use Google's consent form.</li>
                     <li><strong>Android:</strong> You can delete or reset your advertising ID in Settings &gt; Privacy &gt; Ads.</li>
                 </ul>
                 <ul>
+                    <li><a href="https://unity.com/legal/game-player-and-app-user-privacy-policy" target="_blank" rel="noopener noreferrer">Unity Privacy Policy</a></li>
                     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a></li>
                     <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses information from sites or apps that use its services</a></li>
                     <li><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase Privacy</a></li>
@@ -84,7 +86,7 @@
 
             <section id="deletion">
                 <h2>4. Deletion</h2>
-                <p>Game data stored on your device is erased immediately when you delete the app. Information processed by Firebase and AdMob is deleted automatically when its retention period ends.</p>
+                <p>Game data stored on your device is erased immediately when you delete the app. Information processed by Firebase is deleted automatically when its retention period ends. Information processed by the ad provider (Unity, or Google AdMob in earlier versions) is deleted according to that provider's policies.</p>
             </section>
 
             <section id="your-rights">
